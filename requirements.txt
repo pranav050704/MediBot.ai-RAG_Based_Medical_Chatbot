@@ -1,0 +1,12 @@
+
+streamlit
+python-dotenv
+numpy
+qdrant-client
+sentence-transformers
+groq
+PyPDF2
+Pillow
+pytesseract
+tqdm
+langchain-text-splitters

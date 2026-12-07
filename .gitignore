@@ -1,0 +1,42 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local vector database
+vectorstore/qdrant_db/
+
+# Generated embeddings and document metadata
+vectorstore/embeddings.npy
+vectorstore/docs.jsonl
+
+# Conversation history
+conversations/
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Medical knowledge base (copyrighted source)
+data/
